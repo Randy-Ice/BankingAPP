@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using BankingAPP.Features.V1.Users;
+using Microsoft.EntityFrameworkCore;
 
 namespace BankingAPP.Data
 {
@@ -8,5 +9,6 @@ namespace BankingAPP.Data
         {
 
         }
+        public DbSet<User> Users { get; set; }
     }
 }
