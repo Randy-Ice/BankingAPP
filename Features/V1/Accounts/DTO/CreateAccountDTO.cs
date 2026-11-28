@@ -6,5 +6,6 @@
         public decimal CheckingBalance { get; set; }
         public decimal SavingsBalance { get; set; }
         public decimal Debt { get; set; }
+        public Guid UserId { get; set; }
     }
 }
