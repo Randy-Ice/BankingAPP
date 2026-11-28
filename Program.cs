@@ -30,7 +30,7 @@ namespace BankingAPP
 
             //Connection string
             Env.Load();
-            var connectionString = Environment.GetEnvironmentVariable("");
+            var connectionString = Environment.GetEnvironmentVariable("CONNECTION_STRING");
             //Project Database
             builder.Services.AddDbContext<ProjectDB>(options =>
             {
